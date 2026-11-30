@@ -85,6 +85,15 @@ DOI: <a href="https://ieeexplore.ieee.org/document/8742903">10.1109/TAC.2019.292
 65th IEEE Conference on Decision and Control, Honolulu, Hawaii, Dec 2026.
 </li>
 
+<li> P. Grünter, E. Elokda, K. H. Johansson, <b>A. Fontan</b>, <i>Recommendations and Polarization in Linear-Influence Models</i>, (extended abstract), 2026 CPHS, Redondo Beach, California, US, Dec 2026 
+</li>
+
+<li> M. Farjadnia, E. Elokda, <b>A. Fontan</b>, M. Molinari, <i>Sustainable Heating with Karma: A Simulation Study of the KTH Live-In Lab</i>,, 2026 CPHS, Redondo Beach, California, US, Dec 2026
+</li>
+
+<li> M. Alutto, K. H. Johansson, <b>A. Fontan</b>, L. Zino, <i>Who Leads the Crowd? An Experimental Proof-of-Concept for Modeling Emergent Leadership in Opinion Dynamics</i>,, 2026 CPHS, Redondo Beach, California, US, Dec 2026 
+</li>
+
 <li> M. Alutto, F. Dabbene, <b>A. Fontan</b>, K. H. Johansson, and C. Ravazzi, <i>On a Coupled Adoption-Opinion Framework for Competing Innovations</i>, 23rd IFAC World Congress, Busan, Korea, Aug 2026.
 <a href="https://arxiv.org/abs/2601.16719">arXiv:2601.16719</a>
 </li>
