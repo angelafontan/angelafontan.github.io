@@ -8,7 +8,13 @@ classes: wide
 ## Invited talks and seminars
 <ul>
 
-<li> <a href="https://collectivebehavior.polito.it">Hacking Collective Behavior</a>, Politecnico di Torino, Turin, 2-3 July, 2026
+<li> <a href = https://fskerman.github.io/networksday.html">Networks Day</a>, Uppsala University, Dec 2, 2026
+</li>
+
+<li> Workshop on *Modelling Social Systems and Democratic Challenges*, Pufendorf Institute for Advanced Studies, Lund University, Nov 26, 2026
+</li>
+
+<li> <a href="https://collectivebehavior.polito.it">Hacking Collective Behavior</a>, Politecnico di Torino, Turin, July 2-3, 2026
 </li>
 
 <li> Lund University, Jan 23, 2025</li>
