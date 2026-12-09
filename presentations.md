@@ -8,7 +8,7 @@ classes: wide
 ## Invited talks and seminars
 <ul>
 
-<li> <a href = https://fskerman.github.io/networksday.html">Networks Day</a>, Uppsala University, December 2, 2026
+<li> <a href="https://fskerman.github.io/networksday.html">Networks Day</a>, Uppsala University, December 2, 2026
 </li>
 
 <li> Workshop on *Modelling Social Systems and Democratic Challenges*, Pufendorf Institute for Advanced Studies, Lund University, November 26, 2026
